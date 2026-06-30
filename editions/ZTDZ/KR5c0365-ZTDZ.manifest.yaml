@@ -1,0 +1,39 @@
+canonical_identifier: bkk:krp/KR5c0365/ZTDZ/v1
+canonical_location: https://kanripo.org/bkk/KR5c0365/ZTDZ/v1
+canonical_set:
+  identifier: bkk:charset/cjk-v1
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+metadata:
+  title: 宋東太乙宮碑銘
+  date: '2015-08-29 00:56:59.203120'
+  source:
+    repository: kanripo
+    path: KR5c0365
+  image_base_urls:
+    SJB: http://img.kanripo.org/daoist/ztdz/
+    CK-KZ: http://img.kanripo.org/daoist/dzjy/CK-KZ/
+    YP-C: http://img.kanripo.org/daoist/dzjy/JY-C/
+    HFL: http://img.kanripo.org/daoist/ztdz/
+  edition:
+    short: ZTDZ
+    label: 【正統道藏・三家本】
+entity_encoding:
+  identifier: bkk:encoding/kanripo-pua-v1
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+assets:
+  parts:
+  - {seq: 0, filename: KR5c0365_000-ZTDZ.yaml, hash: 'sha256:eaa548648c7c69e0a7ee5b559f5da45da8f0434b695efbe90017b8bab024d641'}
+  markers:
+  - {seq: 0, role: markers, filename: assets/KR5c0365_000-ZTDZ.markers.yaml, hash: 'sha256:bec64203496eae475eca86ab4995fc5c724860df3e40f466811aed7678a0d7a5'}
+table_of_contents:
+- ref:
+    seq: 0
+    marker_id: KR5c0365_SJB_000-190687b
+    span:
+    - body
+    - 0
+    - 1400
+  label: juan 000
+  type: section
+  level: 1
+hash: sha256:36ef9b3bc3e6405c86435fb9e73fbc6f648885a981172ba718b2bf66691828a9
